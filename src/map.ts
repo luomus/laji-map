@@ -1048,7 +1048,7 @@ export default class LajiMap {
 					attribution: sykeAttribution
 				}),
 				// eslint-disable-next-line max-len
-				biodiversityForestZones: createLayer("https://paikkatiedot.ymparisto.fi/geoserver/syke_monimuotoisuudelletarkeatmetsaalueetzonation/wms", { defaultOpacity: 0.5 })("Alueellinen_1_Lahopuupotentiaali"),
+				biodiversityForestZones: createLayer("https://paikkatiedot.ymparisto.fi/geoserver/syke_monimuotoisuudelletarkeatmetsaalueetzonation2018/wms", { defaultOpacity: 0.5 })("Zonation2018_Alueellinen_1_Lahopuupotentiaali"),
 				habitat: lukeLayer("MVMI:kasvupaikka_1519", { defaultOpacity: 0.5 }),
 				ageOfTrees: lukeLayer("MVMI:ika_1519", { defaultOpacity: 0.5 }),
 				kiinteistojaotus: getMMLLayer("kiinteisto")("kiinteistojaotus"),
